@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WinPlanner</title>
+
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="layout">
+
+<aside class="sidebar">
+
+<h2>WinPlanner</h2>
+
+<a href="index.html">Dashboard</a>
+<a href="modules/proyectos/proyectos.html">Proyectos</a>
+<a href="modules/planeacion/planeacion.html">Planeación</a>
+<a href="modules/colaboracion/colaboracion.html">Colaboración</a>
+<a href="modules/ia/ia.html">IA & Analítica</a>
+
+</aside>
+
+<main class="content">
+
+<h1>Dashboard</h1>
+
+<div class="cards">
+
+<div class="card">
+<h3>Proyectos activos</h3>
+<p>12</p>
+</div>
+
+<div class="card">
+<h3>Tareas completadas</h3>
+<p>84</p>
+</div>
+
+<div class="card">
+<h3>Equipos</h3>
+<p>6</p>
+</div>
+
+<div class="card">
+<h3>Análisis IA</h3>
+<p>14</p>
+</div>
+
+</div>
+
+<div class="chartBox">
+<canvas id="chart"></canvas>
+</div>
+
+</main>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

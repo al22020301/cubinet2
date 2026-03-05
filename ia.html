@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>IA</title>
+<link rel="stylesheet" href="../../css/style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+<aside class="sidebar">
+<h2>WinPlanner</h2>
+<a href="../../index.html">Dashboard</a>
+<a href="../proyectos/proyectos.html">Proyectos</a>
+<a href="../planeacion/planeacion.html">Planeación</a>
+<a href="../colaboracion/colaboracion.html">Colaboración</a>
+<a href="ia.html">IA</a>
+</aside>
+
+<main class="content">
+
+<h1>Asistente IA</h1>
+
+<input id="consulta" placeholder="Escribe tu consulta">
+<button onclick="analizar()">Analizar</button>
+
+<textarea id="resultado" style="width:100%;height:200px;margin-top:10px"></textarea>
+
+</main>
+
+</div>
+
+<script>
+
+function analizar(){
+
+let c=document.getElementById("consulta").value
+
+document.getElementById("resultado").value =
+"Consulta: "+c+"\n\nResultado:\nPosible riesgo medio detectado. Revisar indicadores."
+
+}
+
+</script>
+
+</body>
+</html>

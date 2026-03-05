@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Colaboración</title>
+<link rel="stylesheet" href="../../css/style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+<aside class="sidebar">
+<h2>WinPlanner</h2>
+<a href="../../index.html">Dashboard</a>
+<a href="../proyectos/proyectos.html">Proyectos</a>
+<a href="../planeacion/planeacion.html">Planeación</a>
+<a href="colaboracion.html">Colaboración</a>
+<a href="../ia/ia.html">IA</a>
+</aside>
+
+<main class="content">
+
+<h1>Chat de equipo</h1>
+
+<div id="chat" class="chatBox"></div>
+
+<input id="msg">
+<button onclick="send()">Enviar</button>
+
+</main>
+
+</div>
+
+<script>
+
+function send(){
+
+let input=document.getElementById("msg")
+let chat=document.getElementById("chat")
+
+if(input.value.trim()=="") return
+
+let div=document.createElement("div")
+div.className="msg me"
+div.textContent=input.value
+
+chat.appendChild(div)
+
+input.value=""
+
+chat.scrollTop=chat.scrollHeight
+
+}
+
+</script>
+
+</body>
+</html>
